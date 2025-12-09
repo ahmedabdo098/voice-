@@ -1,0 +1,5 @@
+{
+  "name": "MasriKids TTS",
+  "description": "A cheerful Text-to-Speech application that converts text into Egyptian Arabic dialect using child-friendly voices.",
+  "requestFramePermissions": []
+}
